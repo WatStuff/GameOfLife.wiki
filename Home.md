@@ -39,7 +39,7 @@ The game made its first public appearance in the October 1970 issue of Scientifi
 Many different types of patterns occur in the Game of Life, which are classified according to their behaviour. Common pattern types include: still lifes, which do not change from one generation to the next; oscillators, which return to their initial state after a finite number of generations; and spaceships, which translate themselves across the grid.
 Some frequently occurring examples of the three aforementioned pattern types are shown below, with live cells shown in black and dead cells in white. Period refers to the number of ticks a pattern must iterate through before returning to its initial configuration. 
 
-## 4-The applications of the algorithms in the music.
+## 4-The applications of the algorithms in music.
 Various musical composition techniques use Conway's Life, especially in MIDI sequencing. A variety of programs exist for creating sound from patterns generated in Life.
 You can also check this youtube links to hear the sound of The Game of Life. Enjoy them!
 <ul><a href="https://www.youtube.com/watch?v=x22zysfrVSk">Video 1</a> </ul>
