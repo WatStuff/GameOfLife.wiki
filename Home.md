@@ -42,9 +42,9 @@ Some frequently occurring examples of the three aforementioned pattern types are
 ## 4-The applications of the algorithms in the music.
 Various musical composition techniques use Conway's Life, especially in MIDI sequencing. A variety of programs exist for creating sound from patterns generated in Life.
 You can also check this youtube links to hear the sound of The Game of Life. Enjoy them!
-<ul>https://www.youtube.com/watch?v=x22zysfrVSk </ul>
-<ul>https://www.youtube.com/watch?v=IAiTL6lglXc </ul>
-<ul>https://www.youtube.com/watch?v=zbVOK2GLV-E </ul>
+<ul><a href="https://www.youtube.com/watch?v=x22zysfrVSk">Video 1</a> </ul>
+<ul><a href"https://www.youtube.com/watch?v=IAiTL6lglXc">Video 2</a> </ul>
+<ul><a href="https://www.youtube.com/watch?v=zbVOK2GLV-E">Video 3</a> </ul>
 
 
 
