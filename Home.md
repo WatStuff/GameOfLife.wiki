@@ -46,7 +46,7 @@ You can also check this youtube links to hear the sound of The Game of Life. Enj
 <ul><a href="https://www.youtube.com/watch?v=zbVOK2GLV-E">Video 2</a> </ul>
 
 
-<i>Are you ready to play The Game of Life? </i>
-<i><b>The team of WatStuff</b></i>
+<i>Are you ready to play The Game of Life? </i><br /><br />
+<i><b>The team of WatStuff.</b></i>
 
 
