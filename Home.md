@@ -43,8 +43,9 @@ Some frequently occurring examples of the three aforementioned pattern types are
 Various musical composition techniques use Conway's Life, especially in MIDI sequencing. A variety of programs exist for creating sound from patterns generated in Life.
 You can also check this youtube links to hear the sound of The Game of Life. Enjoy them!
 <ul><a href="https://www.youtube.com/watch?v=x22zysfrVSk">Video 1</a> </ul>
-<ul><a href"https://www.youtube.com/watch?v=IAiTL6lglXc">Video 2</a> </ul>
-<ul><a href="https://www.youtube.com/watch?v=zbVOK2GLV-E">Video 3</a> </ul>
+<ul><a href="https://www.youtube.com/watch?v=zbVOK2GLV-E">Video 2</a> </ul>
+
+<i>Are you ready to play The Game of (not your) Life </i>
 
 
 
